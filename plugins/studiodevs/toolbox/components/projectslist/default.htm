@@ -1,6 +1,9 @@
 <ul class="post-list">
     {% for project in __SELF__.projects %}
     {% set projectPage = project.program ~ '/projekt' %}
+    {% if project.program == 'pu-wsm' %}
+        {% set projectPage = 'pu/wsm/projekt' %}    
+    {% endif %}
     <a href={{ projectPage|page({slug: project.slug}) }}>
         <div class="card mb-3" style="max-width: 100%;">
             <div class="row no-gutters">
