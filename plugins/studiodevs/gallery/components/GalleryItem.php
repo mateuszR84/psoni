@@ -67,6 +67,7 @@ class GalleryItem extends ComponentBase
             'kt-galeria' => '/kt/galeria',
             'mt-galeria' => '/mt/galeria',
             'wsm-galeria' => '/wsm/galeria',
+            'wsm-wsparcie-galeria' => '/wsm-wsparcie/galeria',
             'ord-galeria' => '/ord/galeria',
             'pu-galeria' => '/pu/galeria',
 	    'pu-wsm-galeria' => '/pu/wsm/galeria',

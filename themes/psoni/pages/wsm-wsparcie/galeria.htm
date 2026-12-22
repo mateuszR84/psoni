@@ -1,0 +1,19 @@
+url = "/wsm-wsparcie/galeria"
+layout = "wsm-wsparcie"
+title = "Galeria"
+
+[galleryList]
+categoryFilter = "wsm-wsparcie-galeria"
+galleriesPerPage = 12
+noGalleriesMessage = "Brak galerii"
+isPublished = 1
+sortBy = "published_at"
+==
+<div class="title-border">
+    <h1 class="py-1 text-center">Galeria</h1>
+</div>
+<div class="container">
+    <div class="row">
+        {% component 'galleryList' %}
+    </div>
+</div>
