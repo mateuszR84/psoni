@@ -36,7 +36,8 @@ class Project extends Model
         return [
             'mt' => 'MT',
             'kt' => 'KT',
-            'wsm' => 'WSM',
+            'wsm' => 'WSM - budowa',
+            'wsm-wsparcie' => 'Wsparcie mieszkańców WSM',
             'ord' => 'ORD',
             'pu-wsm' => 'PU WSM'
         ];
