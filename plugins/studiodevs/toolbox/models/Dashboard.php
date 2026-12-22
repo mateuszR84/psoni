@@ -32,7 +32,8 @@ class Dashboard extends Model
     public static function getProjectOptions(): array
     {
         return [
-            'wsm' => 'WSM',
+            'wsm' => 'WSM - budowa',
+            'wsm-wsparcie' => 'Wsparcie mieszkańców WSM',
             'pu-wsm' => 'PU-WSM'
         ];
     }
